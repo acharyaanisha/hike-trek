@@ -138,7 +138,9 @@ class _ActionChip extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
       decoration: BoxDecoration(
-        color: active ? AppColors.primary.withOpacity(0.15) : AppColors.surface,
+        color: active
+            ? AppColors.primary.withValues(alpha: 0.15)
+            : AppColors.surface,
         borderRadius: BorderRadius.circular(14),
         border: Border.all(
           color: active ? AppColors.primary : AppColors.border,
